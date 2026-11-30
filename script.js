@@ -117,7 +117,7 @@
       $('#case-copy').textContent = project.dataset.copy;
       $('#case-type').textContent = project.dataset.type;
       $('#case-services').textContent = project.dataset.services;
-      $('#case-year').textContent = project.dataset.year;
+      $('#case-year').textContent = project.dataset.year || '—';
       const link = $('#case-link');
       if (project.dataset.link) {
         link.href = project.dataset.link;
@@ -425,7 +425,7 @@ if (creditsEl) {
     const b = document.createElement('b');
     b.textContent = p.dataset.title;
     const s = document.createElement('span');
-    s.textContent = `${p.dataset.type} · ${p.dataset.year} · ${String(i + 1).padStart(2, '0')}/${String(projects.length).padStart(2, '0')}`;
+    s.textContent = `${p.dataset.type} · ${p.dataset.year || '—'} · ${String(i + 1).padStart(2, '0')}/${String(projects.length).padStart(2, '0')}`;
     li.append(b, s);
     creditsEl.appendChild(li);
   });
