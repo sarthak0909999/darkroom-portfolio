@@ -1,0 +1,41 @@
+{
+  "meta": {
+    "name": "DARKROOM / Sarthak Rawat",
+    "version": "1.0.0",
+    "note": "Figma-ready token sheet. Import as variables: colour, type, spacing, motion."
+  },
+  "color": {
+    "void": "#0C0815",
+    "paper": "#EDEDF1",
+    "accent": "#8082F8",
+    "line": "rgba(237,237,241,0.16)",
+    "muted": "rgba(237,237,241,0.58)",
+    "panel": "rgba(237,237,241,0.04)"
+  },
+  "type": {
+    "display": "Arial Narrow, Impact, DIN Condensed, Helvetica Neue, sans-serif",
+    "body": "ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif",
+    "mono": "ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace",
+    "scale": { "kicker": 11, "meta": 10, "body": 16, "h3": 38, "h2": 108, "hero": 260 },
+    "tracking": { "mono": "0.14em", "display": "-0.045em" }
+  },
+  "spacing": { "s1": 8, "s2": 16, "s3": 24, "s4": 40, "s5": 64, "s6": 96, "maxWidth": 1280 },
+  "motion": {
+    "ease": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "hoverMs": 220,
+    "irisMs": 520,
+    "caseCutMs": 420,
+    "scrollRange": "entry 4% cover 32%"
+  },
+  "effects": {
+    "portrait": "grayscale(1) brightness(1.62) contrast(1.14) + scroll mask reveal (light-silhouette treatment; a transparent cut-out sharpens it further)",
+    "typeBlend": "mix-blend-mode: difference - bracket name [ SARTHAK RAWAT ] inverts over the portrait",
+    "gridDrift": "translateY(-90px) mapped to scroll progress",
+    "scanline": "repeating-linear-gradient 1px / 5px, overlay blend, 0.14 opacity",
+    "irisCut": "View Transition clip-path circle 0% -> 150%",
+    "apertureCard": "perspective rotateY capped at 14deg",
+    "orbitRing": "7s linear rotating ring with glowing node on the ORBITAL card",
+    "chipParallax": "12 stack chips, depth 0.5-1.2, pointer-parallax lerp 0.06 at 26px/18px range, float 5px alternate 6-9s",
+    "filmMode": "full-screen 7-scene viewer, wheel-accumulator scene advance (220px threshold), live timecode at 25fps, progress rail, WebAudio drone (default off)"
+  }
+}

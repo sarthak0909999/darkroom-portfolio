@@ -1,0 +1,229 @@
+<!doctype html>
+<!-- language: HTML5, file: darkroom-portfolio/index.html, target: modern browsers, no build step -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sarthak Rawat - Darkroom Portfolio</title>
+  <meta name="description" content="Selected work and experiments by Sarthak Rawat, web developer and creative coder.">
+  <meta name="theme-color" content="#0C0815">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-scan="on" data-grid="on">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="hud" aria-hidden="true">
+    <div class="hud__grid"></div>
+    <div class="hud__scan"></div>
+    <div class="hud__corners"><i></i><i></i><i></i><i></i></div>
+    <div class="hud__top">
+      <span class="hud__brand">SR<span>.</span></span>
+      <span class="hud__chapter" id="hud-chapter">01 / IDENTITY</span>
+      <span class="hud__time" id="hud-time">00:00:00:00</span>
+      <button class="hud__cmd" type="button" id="cmd-open" tabindex="-1"><span class="hud__cmd-full">⌘ K / COMMANDS</span><span class="hud__cmd-short">⌘K</span></button>
+    </div>
+    <div class="hud__rail"><span id="hud-rail"></span></div>
+    <div class="hud__side">FIG. <span id="hud-fig">01</span> — SARTHAK RAWAT</div>
+    <div class="hud__foot"><span>AMS 52.37N 4.89E</span><span id="hud-frame">FRAME 001 / 005</span></div>
+  </div>
+
+  <div class="cursor" aria-hidden="true"><div class="cursor__ring"></div><div class="cursor__dot"></div><span class="cursor__label"></span></div>
+
+  <div class="palette" id="palette" role="dialog" aria-modal="true" aria-labelledby="palette-title" hidden>
+    <div class="palette__inner">
+      <button class="palette__close" type="button" id="palette-close" aria-label="Close command palette">✕</button>
+      <label class="palette__label" id="palette-title" for="palette-input">COMMAND / JUMP TO</label>
+      <input id="palette-input" type="text" placeholder="chapter or project..." autocomplete="off" spellcheck="false">
+      <ul class="palette__list" id="palette-list" role="listbox"></ul>
+      <p class="palette__hint">↑↓ move &nbsp;·&nbsp; ENTER jump &nbsp;·&nbsp; ESC close</p>
+    </div>
+  </div>
+
+  <div class="film" id="film" role="dialog" aria-modal="true" aria-labelledby="film-heading" hidden>
+    <p class="film__heading" id="film-heading" hidden>Sarthak Rawat - the film</p>
+    <div class="film__curtain" id="film-curtain" aria-hidden="true"><span>HELLO</span></div>
+    <div class="film__bar">
+      <button class="film__btn" type="button" id="film-sound" disabled title="No soundtrack file ships with this project — the film plays silent.">NO SOUNDTRACK</button>
+      <button class="film__btn" type="button" id="film-close">CLOSE FILM →</button>
+    </div>
+    <p class="film__meta film__meta--l" aria-hidden="true">00-2026 / PORTFOLIO V1.0</p>
+    <p class="film__meta film__meta--r" aria-hidden="true"><span id="film-no">01</span> / <span id="film-total">07</span> — <span id="film-name">HELLO</span></p>
+    <div class="film__stage" id="film-stage">
+      <section class="scene" data-name="HELLO">
+        <div class="scene__bars" aria-hidden="true"></div>
+        <p class="scene__kicker">SIGNAL ACQUIRED · <span id="scene-hello-time">00:00:00:00</span></p>
+        <h2 class="scene__title scene__title--hello">SARTHAK RAWAT</h2>
+        <p class="scene__sub">A FILM IN SEVEN SCENES · PLAYS ITSELF — SWIPE, SCROLL OR PRESS ↓ TO ADVANCE</p>
+      </section>
+      <section class="scene" data-name="IDENTITY">
+        <p class="scene__kicker">I'M</p>
+        <h2 class="scene__title"><span class="scene__br" aria-hidden="true">[</span>SARTHAK RAWAT<span class="scene__br" aria-hidden="true">]</span></h2>
+        <p class="scene__sub">WEB DEVELOPER / CREATIVE CODER · 21</p>
+      </section>
+      <section class="scene" data-name="PORTRAIT">
+        <div class="scene__portrait"><img src="assets/sarthak.jpg" width="800" height="1000" alt="Portrait of Sarthak Rawat" loading="lazy"></div>
+        <p class="scene__sub">SARTHAK RAWAT · PORTRAIT · 2026</p>
+      </section>
+      <section class="scene" data-name="TOOLKIT">
+        <p class="scene__kicker">THE TOOLS, AS USED</p>
+        <h2 class="scene__title scene__title--mid">CONTRAST FLOOR,<br>RETRY POLICY.</h2>
+        <ul class="scene__stacks" id="scene-stacks"></ul>
+      </section>
+      <section class="scene" data-name="WORK">
+        <p class="scene__kicker">PROOF, NOT THUMBNAILS</p>
+        <ol class="scene__credits" id="scene-credits"></ol>
+      </section>
+      <section class="scene" data-name="MANIFESTO">
+        <h2 class="scene__title scene__title--mid">MOTION THAT CARRIES MEANING.<br>CODE THAT HOLDS UP.</h2>
+        <svg class="scene__pulse" viewBox="0 0 600 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 H180 l14 -34 l12 68 l13 -48 l12 28 H360 l14 -34 l12 68 l13 -48 l12 28 H600" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <p class="scene__sub">INTERFACES WITH INTENT</p>
+      </section>
+      <section class="scene" data-name="SIGNATURE">
+        <h2 class="scene__title scene__title--sig">SARTHAK RAWAT</h2>
+        <p class="scene__sub">NEXT FRAME: YOURS · SARTHAKRAWAT0617@GMAIL.COM</p>
+        <p class="scene__credit">DARKROOM V2.0 · BUILT WITH NATIVE CSS & JS</p>
+      </section>
+    </div>
+    <div class="film__foot">
+      <span class="film__time" id="film-time" aria-hidden="true">00:00:00:00</span>
+      <span class="film__progress" aria-hidden="true"><i id="film-progress"></i></span>
+    </div>
+    <p class="film__coords" aria-hidden="true">AMS 52.37N 4.89E</p>
+    <div class="film__nav">
+      <button class="film__navbtn" type="button" id="film-prev" aria-label="Previous scene">↑ PREV</button>
+      <button class="film__navbtn" type="button" id="film-next" aria-label="Next scene">↓ NEXT</button>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="chapter hero" id="identity" data-chapter="01 / IDENTITY" data-fig="01">
+      <div class="chips" id="chips" aria-hidden="true"></div>
+      <div class="hero__stage">
+        <!-- the real portrait, treated: paper duotone + scanline reveal + grain.
+             edges feather into the void so no photo border shows. -->
+        <div class="hero__figure">
+          <img class="hero__shot" src="assets/sarthak.jpg" width="800" height="1000" alt="Portrait of Sarthak Rawat">
+          <div class="hero__fx hero__fx--tone" aria-hidden="true"></div>
+          <div class="hero__fx hero__fx--scan" aria-hidden="true"></div>
+          <div class="hero__fx hero__fx--grain" aria-hidden="true"></div>
+        </div>
+        <h1 class="hero__type">
+          <span class="hero__im">I'M</span>
+          <span class="hero__bracket" aria-hidden="true">[</span>
+          <span class="hero__name"><span class="glitch" data-text="SARTHAK">SARTHAK</span><br><span class="glitch" data-text="RAWAT">RAWAT</span></span>
+          <span class="hero__bracket" aria-hidden="true">]</span>
+          <span class="hero__counter" aria-hidden="true">[ 02 / SARTHAK RAWAT ]</span>
+        </h1>
+      </div>
+      <div class="hero__copy">
+        <p class="kicker">WEB DEVELOPER / CREATIVE CODER</p>
+        <p class="hero__lede">21 years old. I work at the seam of interface craft and engineering discipline - motion that carries meaning, code that holds up.</p>
+        <div class="hero__actions">
+          <a class="btn magnetic" href="#work" data-cursor="link">See the work <span>↓</span></a>
+          <button class="btn btn--ghost magnetic" type="button" id="hero-film" data-cursor="link">Watch the film <span>▶</span></button>
+        </div>
+        <ul class="hero__tags" aria-label="Disciplines">
+          <li>WebGL</li><li>Motion</li><li>Sound</li><li>TypeScript</li><li>Editorial</li><li>E-commerce</li>
+        </ul>
+      </div>
+      <p class="hero__scroll">SCROLL TO ADVANCE THE SEQUENCE</p>
+    </section>
+
+    <section class="chapter work" id="work" data-chapter="02 / SELECTED WORK" data-fig="02">
+      <header class="chapter__head">
+        <span class="kicker">02 / SELECTED WORK</span>
+        <h2>Proof, not<br>thumbnails.</h2>
+        <p>Each project opens as a case. Descriptions state what was actually built; no invented numbers.</p>
+      </header>
+      <div class="projects" id="projects">
+        <article class="project" data-cursor="view" data-title="APEX / NOCTURNE" data-type="Interactive" data-services="WebGL / Motion / Sound" data-year="2026" data-copy="A cinematic seven-chapter showroom for the Lamborghini Aventador SVJ. Drag the car, scroll the story, sound synthesised in-browser." data-link="https://apexx-eta.vercel.app">
+          <button class="project__hit" type="button" aria-label="Open case: APEX / NOCTURNE"></button>
+          <span class="project__no">01</span>
+          <div class="project__visual project__visual--apex"><img src="assets/apex.jpg" alt="Screenshot of the APEX / NOCTURNE showroom" loading="lazy"><span class="project__fig" aria-hidden="true">FIG. 01</span></div>
+          <div class="project__meta"><h3>APEX / NOCTURNE</h3><p>Interactive · WebGL / Motion / Sound</p><p class="project__dims" aria-hidden="true">1000 × 896 · 01 / 04</p></div>
+          <span class="project__cta">VIEW CASE →</span>
+        </article>
+        <article class="project" data-cursor="view" data-title="ORBITAL" data-type="Interactive" data-services="TypeScript / WebGL / Motion" data-year="2026" data-copy="A space-exploration site with a WebGL star field, an animated planet and telemetry-style readouts. Scroll drives the trajectory sequence." data-link="https://orbital-mauve-three.vercel.app">
+          <button class="project__hit" type="button" aria-label="Open case: ORBITAL"></button>
+          <span class="project__no">02</span>
+          <div class="project__visual project__visual--orbital"><img src="assets/orbital.jpg" alt="Screenshot of the ORBITAL space-exploration site" loading="lazy"><i class="project__orbit" aria-hidden="true"></i><span class="project__fig" aria-hidden="true">FIG. 02</span></div>
+          <div class="project__meta"><h3>ORBITAL</h3><p>Interactive · TypeScript / WebGL / Motion</p><p class="project__dims" aria-hidden="true">1000 × 700 · 02 / 04</p></div>
+          <span class="project__cta">VIEW CASE →</span>
+        </article>
+        <article class="project" data-cursor="view" data-title="NEHA ARORA" data-type="Editorial" data-services="TypeScript / Editorial / E-commerce" data-year="2026" data-copy="A bespoke couture atelier site with editorial photography, collection chapters and a private-appointment call to action. The site labels its copy as demonstration content." data-link="https://neha-arora.vercel.app">
+          <button class="project__hit" type="button" aria-label="Open case: NEHA ARORA"></button>
+          <span class="project__no">03</span>
+          <div class="project__visual project__visual--neha"><img src="assets/neha-arora.jpg" alt="Screenshot of the NEHA ARORA atelier site" loading="lazy"><span class="project__fig" aria-hidden="true">FIG. 03</span></div>
+          <div class="project__meta"><h3>NEHA ARORA</h3><p>Editorial · TypeScript / Atelier</p><p class="project__dims" aria-hidden="true">1000 × 700 · 03 / 04</p></div>
+          <span class="project__cta">VIEW CASE →</span>
+        </article>
+        <article class="project" data-cursor="view" data-title="NEXUS" data-type="Web build" data-services="TypeScript / Vercel" data-year="2026" data-copy="A TypeScript project with a public GitHub repository. Source is available to browse." data-link="https://github.com/sarthak0909999/nexus">
+          <button class="project__hit" type="button" aria-label="Open case: NEXUS"></button>
+          <span class="project__no">04</span>
+          <div class="project__visual project__visual--cursor" aria-hidden="true"><span>NX</span><span class="project__fig">FIG. 04</span></div>
+          <div class="project__meta"><h3>NEXUS</h3><p>Web build · TypeScript</p><p class="project__dims" aria-hidden="true">04 / 04</p></div>
+          <span class="project__cta">VIEW SOURCE ↗</span>
+        </article>
+        </div>
+    </section>
+
+    <section class="chapter about" id="about" data-chapter="03 / ABOUT" data-fig="03">
+      <div class="about__copy">
+        <span class="kicker">03 / ABOUT</span>
+        <h2>Design sense.<br>Developer hands.</h2>
+        <p>I care about the contrast floor and the retry policy in the same breath. Interfaces should feel considered and hold up under real use.</p>
+        <dl class="about__facts">
+          <div><dt>NAME</dt><dd>Sarthak Rawat</dd></div>
+          <div><dt>AGE</dt><dd>21</dd></div>
+          <div><dt>EMAIL</dt><dd>sarthakrawat0617@gmail.com</dd></div>
+          <div><dt>PHONE</dt><dd>9818279348</dd></div>
+          <div><dt>GITHUB</dt><dd><a href="https://github.com/sarthak-6b66" target="_blank" rel="noopener noreferrer" data-cursor="link">sarthak-6b66 ↗</a></dd></div>
+        </dl>
+      </div>
+      <div class="about__portrait"><img src="assets/sarthak.jpg" width="800" height="1000" alt="Portrait of Sarthak Rawat"><span class="about__fig" aria-hidden="true">FIG. 01 — 800 × 1000</span></div>
+    </section>
+
+    <section class="chapter lab" id="lab" data-chapter="04 / LAB" data-fig="04">
+      <header class="chapter__head">
+        <span class="kicker">04 / LAB</span>
+        <h2>Three switches.</h2>
+        <p>Each tile changes one layer of the site. No effects are hidden from you.</p>
+      </header>
+      <div class="lab__tiles">
+        <button class="tile magnetic" type="button" data-switch="scan" data-cursor="view"><span>SCAN / 01</span><b>Toggle the scanline</b></button>
+        <button class="tile magnetic" type="button" data-switch="grid" data-cursor="view"><span>GRID / 02</span><b>Drop the grid</b></button>
+        <button class="tile magnetic" type="button" data-switch="iris" data-cursor="view"><span>IRIS / 03</span><b>Cut the frame</b></button>
+      </div>
+      <p class="lab__status" id="lab-status" aria-live="polite">All layers on.</p>
+    </section>
+
+    <section class="chapter contact" id="contact" data-chapter="05 / CONTACT" data-fig="05">
+      <span class="kicker">05 / CONTACT</span>
+      <h2>Next frame:<br><em>yours.</em></h2>
+      <a class="contact__mail" href="mailto:sarthakrawat0617@gmail.com" data-cursor="link">sarthakrawat0617@gmail.com ↗</a>
+      <div class="contact__links">
+        <a href="https://github.com/sarthak-6b66" target="_blank" rel="noopener noreferrer" data-cursor="link">GitHub ↗</a>
+        <a href="tel:9818279348" data-cursor="link">Call 9818279348 ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="case" id="case" role="dialog" aria-modal="true" aria-labelledby="case-title" hidden>
+    <div class="case__panel">
+      <button class="case__close" type="button" id="case-close" aria-label="Close case" data-cursor="link">CLOSE ✕</button>
+      <span class="kicker" id="case-kicker">CASE / 01</span>
+      <h2 id="case-title">Title</h2>
+      <p class="case__copy" id="case-copy"></p>
+      <dl class="case__facts">
+        <div><dt>TYPE</dt><dd id="case-type"></dd></div>
+        <div><dt>SERVICES</dt><dd id="case-services"></dd></div>
+        <div><dt>YEAR</dt><dd id="case-year"></dd></div>
+      </dl>
+      <a class="btn" id="case-link" href="https://apexx-eta.vercel.app" target="_blank" rel="noopener noreferrer" data-cursor="link" hidden>Visit live site ↗</a>
+    </div>
+  </div>
+
+  <footer class="footer"><span>© <span id="year">2026</span> SARTHAK RAWAT</span><span>DARKROOM / BUILT WITH NATIVE CSS</span><a href="#identity" data-cursor="link">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
