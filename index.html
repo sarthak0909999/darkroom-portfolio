@@ -9,7 +9,7 @@
   <meta name="theme-color" content="#0C0815">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body data-scan="on" data-grid="on">
+<body data-scan="off" data-grid="off">
   <a class="skip" href="#main">Skip to content</a>
 
   <div class="hud" aria-hidden="true">
@@ -97,26 +97,9 @@
 
   <main id="main">
     <section class="chapter hero" id="identity" data-chapter="01 / IDENTITY" data-fig="01">
-      <div class="chips" id="chips" aria-hidden="true"></div>
-      <div class="hero__stage">
-        <!-- the real portrait, treated: paper duotone + scanline reveal + grain.
-             edges feather into the void so no photo border shows. -->
-        <div class="hero__figure">
-          <img class="hero__shot" src="assets/sarthak.jpg" width="800" height="1000" alt="Portrait of Sarthak Rawat">
-          <div class="hero__fx hero__fx--tone" aria-hidden="true"></div>
-          <div class="hero__fx hero__fx--scan" aria-hidden="true"></div>
-          <div class="hero__fx hero__fx--grain" aria-hidden="true"></div>
-        </div>
-        <h1 class="hero__type">
-          <span class="hero__im">I'M</span>
-          <span class="hero__bracket" aria-hidden="true">[</span>
-          <span class="hero__name"><span class="glitch" data-text="SARTHAK">SARTHAK</span><br><span class="glitch" data-text="RAWAT">RAWAT</span></span>
-          <span class="hero__bracket" aria-hidden="true">]</span>
-          <span class="hero__counter" aria-hidden="true">[ 02 / SARTHAK RAWAT ]</span>
-        </h1>
-      </div>
-      <div class="hero__copy">
+      <div class="hero__intro">
         <p class="kicker">WEB DEVELOPER / CREATIVE CODER</p>
+        <h1 class="hero__title">Sarthak<br>Rawat</h1>
         <p class="hero__lede">21 years old. I work at the seam of interface craft and engineering discipline - motion that carries meaning, code that holds up.</p>
         <div class="hero__actions">
           <a class="btn magnetic" href="#work" data-cursor="link">See the work <span>↓</span></a>
@@ -126,6 +109,10 @@
           <li>WebGL</li><li>Motion</li><li>Sound</li><li>TypeScript</li><li>Editorial</li><li>E-commerce</li>
         </ul>
       </div>
+      <figure class="hero__portrait">
+        <img src="assets/sarthak.jpg" width="800" height="1000" alt="Portrait of Sarthak Rawat">
+        <figcaption>FIG. 01 — 800 × 1000</figcaption>
+      </figure>
       <p class="hero__scroll">SCROLL TO ADVANCE THE SEQUENCE</p>
     </section>
 
@@ -236,7 +223,7 @@
         <button class="tile magnetic" type="button" data-switch="grid" data-cursor="view"><span>GRID / 02</span><b>Drop the grid</b></button>
         <button class="tile magnetic" type="button" data-switch="iris" data-cursor="view"><span>IRIS / 03</span><b>Cut the frame</b></button>
       </div>
-      <p class="lab__status" id="lab-status" aria-live="polite">All layers on.</p>
+      <p class="lab__status" id="lab-status" aria-live="polite">Scanline and grid off by default — turn them on below.</p>
     </section>
 
     <section class="chapter contact" id="contact" data-chapter="05 / CONTACT" data-fig="05">

@@ -19,7 +19,7 @@
   const rail = $('#hud-rail');
   const grid = $('.hud__grid');
   const clock = $('#hud-time');
-  const figure = $('.hero__shot');
+  const figure = $('.hero__portrait img');
   let ticking = false;
   function onScroll() {
     if (ticking) return;
@@ -231,7 +231,7 @@
     if (e.key === 'Enter') { e.preventDefault(); runCommand(filtered[active]); }
   });
 
-  // ---- tool-chip parallax field ----
+  // ---- verified tool labels: glyphs + names used by the film's TOOLKIT scene ----
 const GLYPHS = {
   ts: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><text x="12" y="16" text-anchor="middle" font-size="7" fill="currentColor" stroke="none" font-family="monospace">TS</text></svg>',
   js: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><text x="12" y="16" text-anchor="middle" font-size="7" fill="currentColor" stroke="none" font-family="monospace">JS</text></svg>',
@@ -267,51 +267,6 @@ const STACK = [
   { label: 'IntersectionObserver', glyph: 'observer' },
   { label: 'rAF', glyph: 'raf' },
 ];
-// spots are percentages of the chip field; the CSS top clamp keeps every chip
-// clear of the fixed HUD bar at any viewport height. Left-column spots stay
-// above the copy block or below its bottom edge so none hides behind its scrim.
-const CHIP_SPOTS = [
-  { x: '4%', y: '12%', d: 0.5 }, { x: '14%', y: '77%', d: 0.8 }, { x: '27%', y: '20%', d: 0.6 },
-  { x: '46%', y: '76%', d: 1.0 }, { x: '45%', y: '13%', d: 0.7 }, { x: '66%', y: '55%', d: 1.2 },
-  { x: '63%', y: '14%', d: 0.9 }, { x: '70%', y: '30%', d: 0.6 }, { x: '78%', y: '13%', d: 1.1 },
-  { x: '82%', y: '52%', d: 0.8 }, { x: '88%', y: '24%', d: 1.2 }, { x: '74%', y: '70%', d: 1.0 },
-];
-const chipsEl = $('#chips');
-if (chipsEl) {
-  STACK.forEach((tool, i) => {
-    const spot = CHIP_SPOTS[i % CHIP_SPOTS.length];
-    const chip = document.createElement('div');
-    chip.className = 'chip';
-    // spots in the right half land on the pale figure - those chips flip to
-    // dark cards so they read on paper (see .chip--on-figure in the CSS)
-    if (parseFloat(spot.x) >= 60) chip.classList.add('chip--on-figure');
-    chip.style.setProperty('--x', spot.x);
-    chip.style.setProperty('--y', spot.y);
-    chip.style.setProperty('--d', spot.d);
-    chip.style.setProperty('--fdur', `${6 + (i % 4)}s`);
-    chip.style.setProperty('--fdel', `${(i % 5) * 0.4}s`);
-    const fig = String(i + 1).padStart(2, '0');
-    chip.innerHTML = `<div class="chip__in"><span class="chip__fig" aria-hidden="true">FIG. ${fig}</span>${GLYPHS[tool.glyph]}<b>${tool.label}</b><span class="chip__t" aria-hidden="true">T/${fig}</span></div>`;
-    chipsEl.appendChild(chip);
-  });
-}
-if (fine && !reduce && chipsEl && 'IntersectionObserver' in window) {
-  let px = 0, py = 0, tpx = 0, tpy = 0, heroLive = false;
-  new IntersectionObserver(([e]) => { heroLive = e.isIntersecting; }, { threshold: 0 }).observe($('#identity'));
-  addEventListener('pointermove', (e) => {
-    tpx = (e.clientX / innerWidth - 0.5) * 2;
-    tpy = (e.clientY / innerHeight - 0.5) * 2;
-  }, { passive: true });
-  const chipTick = () => {
-    if (heroLive) {
-      px += (tpx - px) * 0.06; py += (tpy - py) * 0.06;
-      chipsEl.style.setProperty('--px', (px * 26).toFixed(2));
-      chipsEl.style.setProperty('--py', (py * 18).toFixed(2));
-    }
-    requestAnimationFrame(chipTick);
-  };
-  requestAnimationFrame(chipTick);
-}
 
 // ---- watch the film ----
 // the project ships no video or audio file (assets/ holds stills only): the
